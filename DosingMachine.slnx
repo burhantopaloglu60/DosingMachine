@@ -2,7 +2,7 @@
   <Folder Name="/Solution Items/">
     <File Path="Global.json" />
   </Folder>
-  <Project Path="./ESP32_ClientPipe/ESP32_ClientPipe Template.csproj" />
-  <Project Path="./esp32_comm/esp32_comm.csproj" />
-  <Project Path="Vision.csproj" />
+  <Project Path="ESP32_ClientPipe/ESP32_ClientPipe Template.csproj" />
+  <Project Path="esp32_comm/esp32_comm.csproj" />
+  <Project Path="Vision/Vision.csproj" />
 </Solution>
